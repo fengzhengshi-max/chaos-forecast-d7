@@ -6,7 +6,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const entry =
-  "By March 2027, eggs hit $18 a dozen, the supermarket shelf sits empty, and a cashier shrugs, 'We haven't had butter since Tuesday.'";
+  "In March 2027, eggs hit $18 a dozen, the bread shelf stands empty, and the cashier shrugs, 'Butter? Haven't seen it since Tuesday.'";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", entry, "utf8");
